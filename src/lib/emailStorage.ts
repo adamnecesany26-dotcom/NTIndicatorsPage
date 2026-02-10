@@ -11,8 +11,8 @@ const STORAGE_KEY_EMAIL = "nt-indicators-email"
 const STORAGE_KEY_TIME = "nt-indicators-email-time"
 const EXPIRY_DAYS = 7
 
-/** Google Drive folder link – replace with your real folder when ready */
-export const DOWNLOAD_LINK = "https://drive.google.com/drive/folders/YOUR_FOLDER_ID"
+/** Google Drive folder – Volume Profile indicator (VolumeProfileIndicator.zip) */
+export const DOWNLOAD_LINK = "https://drive.google.com/drive/folders/1GTgADxlRmy7SHZimqoGAXsmiSn_F_MWc?usp=drive_link"
 
 export function getStoredEmail(): string | null {
   if (typeof window === "undefined") return null

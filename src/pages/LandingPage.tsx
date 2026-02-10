@@ -44,12 +44,25 @@ export function LandingPage() {
       <section className="border-y border-border/40 bg-neutral-50 py-20">
         <div className="container mx-auto max-w-5xl px-4">
           <div className="grid items-center gap-12 md:grid-cols-2">
-            <div>
+            <div className="space-y-4">
               <p className="text-muted-foreground text-lg leading-relaxed">
-                These indicators are built for NinjaTrader 8. They’re for discretionary traders who want
-                volume profile, order flow delta, and session levels in a simple, readable form. No subscriptions,
-                no lock-in—just free downloads in exchange for your email so we can send you the file and
-                occasional updates.
+                Hi, I’m Adam — a developer and a beginner trader.
+              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed">
+                The biggest challenge on my trading journey has been building a solid strategy and dealing with the fact that almost everything on NinjaTrader seems to come with a subscription or a $200+ price tag for indicators.
+              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed">
+                That’s why I built this site.
+              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed font-medium">
+                Everything here is free.<br />
+                No subscriptions.<br />
+                No lock-in.<br />
+                No tricks.
+              </p>
+              <p className="text-muted-foreground text-lg leading-relaxed">
+                I’m sharing simple, readable indicators, whether you just want to upgrade your game or use them definitely, everything is free, open sourced.
+                I specialize in order flow trading, but more indicators are coming soon!
               </p>
             </div>
             <div className="relative overflow-hidden rounded-xl border border-border bg-muted/50">
@@ -81,7 +94,7 @@ export function LandingPage() {
                 return (
                   <div
                     key={ind.slug}
-                    className={`transition-all duration-300 ${isBlurred ? "pointer-events-none select-none" : ""}`}
+                    className={`transition-all duration-300 ${isBlurred ? "pointer-events-none select-none" : ""} ${!isAvailable ? "opacity-65" : ""}`}
                     style={isBlurred ? { filter: "blur(4px)", opacity: 0.7 } : undefined}
                   >
                     <div className="grid min-h-[420px] grid-rows-[1fr_1fr] overflow-hidden rounded-xl border-0 bg-neutral-50 shadow-sm">

@@ -26,9 +26,9 @@ export const indicators: Indicator[] = [
       "Works on any timeframe and instrument",
     ],
     images: [
-      "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=500&fit=crop",
-      "https://images.unsplash.com/photo-1642790106117-e829e14a795f?w=800&h=500&fit=crop",
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop",
+      "/VP1%20(1).png",
+      "/VP1%20(2).png",
+      "/VP1%20(3).png",
     ],
   },
   {

@@ -121,6 +121,20 @@ export function ProductDetailPage() {
                 )}
               </CardContent>
             </Card>
+
+            {/* Feedback – only for Volume Profile */}
+            {indicator.slug === AVAILABLE_INDICATOR_SLUG && (
+              <div className="mt-6 rounded-lg border border-border bg-muted/20 p-4">
+                <h3 className="font-semibold text-foreground">Want to write me a feedback?</h3>
+                <p className="mt-1 text-sm text-muted-foreground">What I should adjust with this indicator?</p>
+                <a
+                  href="mailto:indicatorsbyadam@gmail.com"
+                  className="mt-2 block text-sm font-medium text-primary hover:underline"
+                >
+                  indicatorsbyadam@gmail.com
+                </a>
+              </div>
+            )}
           </div>
         </div>
       </div>
